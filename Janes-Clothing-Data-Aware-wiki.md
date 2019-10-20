@@ -13,3 +13,5 @@ Janes Clothing requires a detailed application to help run her business and docu
 * Holds stock information for product tracking
 * Holds sales information
 
+## License
+
