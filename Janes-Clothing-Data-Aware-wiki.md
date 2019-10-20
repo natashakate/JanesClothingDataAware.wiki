@@ -15,3 +15,4 @@ Janes Clothing requires a detailed application to help run her business and docu
 
 ## License
 
+This application is licensed under the GNU General Public License.
